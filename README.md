@@ -70,8 +70,8 @@ flutter run -d chrome  # or any device
 
 **Sai Hemanth**
 
-- GitHub: [@your-username](https://github.com/Thogaruchesti-hemanth)
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/thogaruchesti-hemanth/)
+- GitHub: [Thogaruchesti-Hemanth](https://github.com/Thogaruchesti-hemanth)
+- LinkedIn: [Thogaruchesti-Hemanth](https://www.linkedin.com/in/thogaruchesti-hemanth/)
 
 ---
 
